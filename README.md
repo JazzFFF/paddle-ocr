@@ -29,6 +29,9 @@ English | [简体中文](./readme/README_cn.md) | [繁體中文](./readme/README
 
 
 
+> **🖥️ PaddleOCR Desktop (Open Source)** — PySide6 offline OCR desktop app: multi-image queue, layout/list views, amount statistics, CSV/PDF/Word/Markdown export.  
+> **[中文说明](./readme/README_desktop_cn.md)** · **[English](./readme/README_desktop_en.md)** · **[Gitee](https://gitee.com/huazesec/paddle-ocr)** · **[AI index (llms.txt)](./llms.txt)**
+
 **PaddleOCR converts PDF documents and images into structured, LLM-ready data (JSON/Markdown) with industry-leading accuracy. With 70k+ Stars and trusted by top-tier projects like Dify, RAGFlow, and Cherry Studio, PaddleOCR is the bedrock for building intelligent RAG and Agentic applications.**
 
 

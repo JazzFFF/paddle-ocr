@@ -15,6 +15,10 @@
 import os
 import sys
 
+from ._utils.local_config import apply_local_config
+
+apply_local_config()
+
 from ._cli import main
 
 

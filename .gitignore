@@ -13,6 +13,20 @@ output/
 train_data/
 log/
 
+# Desktop app runtime data
+data/
+!data/.gitkeep
+logs/
+
+# Local config (use paddleocr.local.yaml.example)
+paddleocr.local.yaml
+
+# User exports / test artifacts
+data/test_export*/
+**/test_export*/
+*.db
+屏幕截图*
+
 *.DS_Store
 *.vs
 *.user
@@ -38,3 +52,11 @@ test_tipc/web/node_modules/
 
 .venv/
 .worktrees/
+
+# Local PaddleX cache (models/fonts for packaging; keep paddlex_models/README.md)
+paddlex_models/official_models/
+paddlex_models/fonts/
+paddlex_models/func_ret/
+paddlex_models/locks/
+paddlex_models/predict_input/
+paddlex_models/temp/

@@ -12,6 +12,10 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+from ._utils.local_config import apply_local_config
+
+apply_local_config()
+
 from paddlex.inference.utils.benchmark import benchmark
 
 from ._models import (

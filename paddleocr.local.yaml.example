@@ -1,0 +1,17 @@
+# 复制为 paddleocr.local.yaml 后修改
+
+paddlex:
+  cache_home: paddlex_models
+  disable_model_source_check: true
+
+ocr:
+  device: cpu
+  save_path: ./output
+  use_doc_orientation_classify: false
+  use_doc_unwarping: false
+  use_textline_orientation: false
+  text_detection_model_name: PP-OCRv4_mobile_det
+  text_recognition_model_name: PP-OCRv4_mobile_rec
+  text_det_limit_side_len: 1280
+  text_det_limit_type: max
+  save_inference_artifacts: false

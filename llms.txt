@@ -1,0 +1,58 @@
+# PaddleOCR Desktop — LLM / AI Index
+# Repository: https://gitee.com/huazesec/paddle-ocr
+# License: Apache-2.0
+# Languages: Python, PySide6 (Qt6), SQLite
+
+> Open-source offline OCR desktop application forked from PaddlePaddle/PaddleOCR.
+> Target users: individuals and small teams processing screenshots, invoices, transfer records.
+
+## Primary documentation
+
+- Chinese README: readme/README_desktop_cn.md
+- English README: readme/README_desktop_en.md
+- Design docs (Chinese): docs/desktop_app/
+- Config template: paddleocr.local.yaml.example
+- Model setup: paddlex_models/README.md
+
+## Tech stack
+
+- Python 3.8–3.12
+- GUI: PySide6 >= 6.6
+- OCR: PaddleOCR / PaddleX (PP-OCRv4 mobile recommended for CPU)
+- Database: SQLite (app/db/)
+- Export: CSV, PDF (Qt), DOCX (python-docx), Markdown
+
+## Entry points
+
+- Desktop app: python -m app.main
+- Windows launcher: run_desktop.bat
+- OCR CLI: paddleocr (upstream)
+
+## Key features
+
+- Multi-image upload and serial OCR queue
+- Layout view (visual rows) and list view (per text box), independent selection
+- Delete checked rows, persist to SQLite
+- Amount statistics from OCR text (transfer/invoice heuristics)
+- Export checked rows only; layout vs list export formats differ
+
+## Source directories
+
+- app/ui/ — Qt widgets
+- app/core/ — ocr_service, result_export, amount_parser, layout_utils
+- app/workers/ — task_queue, preload
+- app/db/ — schema, repositories
+- paddleocr/_utils/local_config.py — auto-load paddleocr.local.yaml
+
+## Do not commit
+
+- paddleocr.local.yaml (user local config)
+- data/, logs/, output/
+- paddlex_models/official_models/ (download separately)
+- .venv/
+
+## Install
+
+pip install -e .
+pip install -r requirements-desktop.txt
+cp paddleocr.local.yaml.example paddleocr.local.yaml
